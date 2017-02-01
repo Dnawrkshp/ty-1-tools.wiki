@@ -24,7 +24,7 @@ After creating your XML file, we need to open it up and add a root element and a
 Next we must add attributes for a name, authors, a version range, and a description.
 
 * Only the name is required, but all are advised.
-* For more information on version ranges, refer to the [[Version Range wiki page|VersionRange]]
+* For more information on version ranges, refer to the [[Version Range wiki page|Version-Range]]
 ```XML
 <root>
   <tymod name="My Mod" authors="Me, Me, and Me" version="[]" description="The bestest ever">
