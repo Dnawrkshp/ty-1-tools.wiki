@@ -15,7 +15,7 @@ Most likely, you will not have to worry about this. However, if your mod involve
 
 ---
 ## Interval Notation
-The Mod Manager interprets the `version` attribute of a tymod element as a range of numbers in interval notation.
+The Mod Manager interprets the `tyversion` attribute of a tymod element as a range of numbers in interval notation.
 
 Notation |  Applied Rule | Description
 ----|------|----
