@@ -7,7 +7,7 @@
 Open your file browser to your installation of Ty. Create the directory `Mods` in this directory if it does not already exist. Open the new `Mods` directory and create a new XML file.
 
 * On Windows, in order to create an XML file, you may have to disable the Hide Extensions option for File Explorer.
-* When choosing a name for your XML file, please choose something unique (not `mod.xml`) so you it doesn't replace another mod by another modder.
+* When choosing a name for your XML file, please choose something unique (not `mod.xml`) so it doesn't replace a different mod.
 * All XML files must be placed within the `Mods` folder. They will not be read from any subdirectories.
 
 ---
@@ -25,10 +25,10 @@ After creating your XML file, we need to open it up and add a root element and a
 
 ---
 ## Defining the mod
-Next we must add attributes for a name, authors, a mod version, a ty version range, and a description.
+Next we must add attributes for a name, authors, a mod version, a ty version dependency, and a description.
 
 * Only the name is required, but all are advised.
-* For more information on version ranges, refer to the [[Version Dependency wiki page|Version-Dependency]]
+* For more information on version dependencies, refer to the [[Version Dependency wiki page|Version-Dependency]]
 ```XML
 <root>
   <tymod name="My Mod" authors="Me, Me, and Me" version="1.0.0" tyversion="[]" description="The bestest ever">
