@@ -11,7 +11,7 @@ The version format of each release of Ty is rX_vX.XX where rX is presumably the 
 ## Why
 Sometimes a mod does not work on all versions. Sometimes it takes version specific data or offsets and has to be updated for each individual version.
 
-Most likely, you will not have to worry about this. But in case your mod involves writing to the game process directly, you should consider implementing this.
+Most likely, you will not have to worry about this. However, if your mod involves writing to the game process directly, you should state specific version(s) of Ty your mod depends on.
 
 ---
 ## Interval Notation
