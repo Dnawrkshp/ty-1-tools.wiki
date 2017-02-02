@@ -16,7 +16,7 @@ Type | Description
 [[translation|Edit-Element-translation]] | Defines an existing entry in the translation files to edit
 [[resource|Edit-Element-resource]] | Defines a file or folder to copy into the [[PC_External|PC_External]] directory
 [[level|Edit-Element-level]] | Defines a level to be added to the game
-[[plugin|Edit-Element-plugin]] | Defines a plugin to be loaded when the game launches
+[[plugin|Edit-Element-plugin]] | Defines a DLL to be loaded when the game launches
 
 ---
 ## Where
