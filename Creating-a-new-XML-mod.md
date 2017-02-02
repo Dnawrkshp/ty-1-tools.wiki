@@ -8,6 +8,7 @@ Open your file browser to your installation of Ty. Create the directory `Mods` i
 
 * On Windows, in order to create an XML file, you may have to disable the Hide Extensions option for File Explorer.
 * When choosing a name for your XML file, please choose something unique (not `mod.xml`) so you it doesn't replace another mod by another modder.
+* All XML files must be placed within the `Mods` folder. They will not be read from any subdirectories.
 
 ---
 ## Setting up your new XML mod
