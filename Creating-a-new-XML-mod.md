@@ -36,4 +36,4 @@ Next we must add attributes for a name, authors, a version range, and a descript
 # Next Steps
 That's a basic implementation. It doesn't do anything, and it won't show up in the manager until it does.
 
-Now you can add [[Edit Elements|EditElements]].
+Now you can add [[Edit Elements|Edit-Elements]] to make your new mod actually do something.
