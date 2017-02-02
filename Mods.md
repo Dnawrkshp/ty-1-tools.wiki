@@ -24,7 +24,7 @@ After creating your XML file, we need to open it up and add a root element and a
 ```
 
 ---
-# Defining the mod
+## Defining the mod
 Next we must add attributes for a name, authors, a mod version, a ty version range, and a description.
 
 * Only the name is required, but all are advised.
@@ -38,7 +38,7 @@ Next we must add attributes for a name, authors, a mod version, a ty version ran
 ```
 
 ---
-# Next Steps
+## Next Steps
 That's a basic implementation. It doesn't do anything, and it won't show up in the manager until it does.
 
 Now you can add [[Edit Elements|Edit-Elements]] to make your new mod actually do something.
