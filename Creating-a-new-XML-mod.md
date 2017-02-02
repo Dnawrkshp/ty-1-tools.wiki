@@ -2,12 +2,14 @@
 1. How and where to create a new XML mod
 2. The basic format of an XML mod
 
+---
 ## Creating your XML file
 Open your file browser to your installation of Ty. Create the directory `Mods` in this directory if it does not already exist. Open the new `Mods` directory and create a new XML file.
 
 * On Windows, in order to create an XML file, you may have to disable the Hide Extensions option for File Explorer.
 * When choosing a name for your XML file, please choose something unique (not `mod.xml`) so you it doesn't replace another mod by another modder.
 
+---
 ## Setting up your new XML mod
 After creating your XML file, we need to open it up and add a root element and a tymod element.
 
@@ -20,6 +22,7 @@ After creating your XML file, we need to open it up and add a root element and a
 </root>
 ```
 
+---
 # Defining the mod
 Next we must add attributes for a name, authors, a version range, and a description.
 
@@ -33,6 +36,7 @@ Next we must add attributes for a name, authors, a version range, and a descript
 </root>
 ```
 
+---
 # Next Steps
 That's a basic implementation. It doesn't do anything, and it won't show up in the manager until it does.
 
