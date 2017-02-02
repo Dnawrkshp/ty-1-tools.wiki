@@ -2,9 +2,11 @@
 1. What edit elements are
 2. Where to use edit elements
 
+---
 ## What
 Edit Elements are elements placed directly within a tymod element. They specify a certain type of mod or edit. Edits tell the Mod Manager what to do.
 
+---
 ## Who
 Currently, the Ty Mod Manager only supports the following edit types.
 
@@ -16,6 +18,7 @@ Type | Description
 [[level|Edit-Element-level]] | Defines a level to be added to the game
 [[plugin|Edit-Element-plugin]] | Defines a plugin to be loaded when the game launches
 
+---
 ## Where
 Edit Elements can only be placed within a tymod element. The following XML file is valid.
 ```XML
