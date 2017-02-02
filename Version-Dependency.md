@@ -18,7 +18,7 @@ Most likely, you will not have to worry about this. However, if your mod involve
 The Mod Manager interprets the `tyversion` attribute of a tymod element as a range of numbers in interval notation.
 
 Notation |  Applied Rule | Description
-----|------|----
+----|--------|----
 r1402 | r1402 ≤ version | Minimum Ty Version of r1402
 (r1402,) | r1402 < version | Ty Version must be larger than r1402
 [,r1402] | r0 ≤ version ≤ r1402 | Ty Version cannot be larger than r1402
