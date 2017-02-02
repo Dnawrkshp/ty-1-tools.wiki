@@ -43,4 +43,4 @@ A little sad, don't you think? Check this out.
 </tymod>
 ```
 
-Suddenly, he has purpose. The only one of his kind.
+Suddenly, it has purpose. The only one of his kind.
