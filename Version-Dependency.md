@@ -24,8 +24,8 @@ r1402 | r1402 ≤ version | Minimum Ty Version of r1402
 [,r1402] | r0 ≤ version ≤ r1402 | Ty Version cannot be larger than r1402
 [,r1402) | r0 ≤ version < r1402 | Ty Version must be less than r1402
 (r1332,r1402] | r1332 < version ≤ r1402 | Ty Version must be greater than r1332 and less than or equal to r1402
-[] | r0 ≤ version ≤ + infinity | Ty Version can be whatever it like, really
 [r1402] | Invalid | Invalid
+ | All Versions | When left blank, the default is to support all versions
 
 ---
 ## Applying Ty Version Interval Notation
