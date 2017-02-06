@@ -2,4 +2,6 @@
 
 #### Here lies information regarding the game and modding it.
 
-To get started follow [[this guide|Mods]].
+To get started head to the [[Install page|Install]].
+
+To get started creating mods, follow [[this guide|Mods]].
