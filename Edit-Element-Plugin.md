@@ -9,7 +9,7 @@ A Plugin edit element is a way to load a plugin (native DLL) into the game. Crea
 
 ---
 ## How
-A plugin element is a very simple edit elements. The only information it needs is the relative path to the plugin DLL.
+A plugin element is a very simple edit element. The only information it needs is the relative path to the plugin DLL.
 
 * The plugin path is relative to the folder that the XML is placed in.
 * Do NOT use absolute paths when specifying the plugin path.
