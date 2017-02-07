@@ -1,7 +1,8 @@
 # Explained in this page
-1. How Ty versions are handled
-2. Why limiting support of different versions of Ty is practical
-3. How to make use of tymod `tyversion` attribute.
+1. [How Ty versions are handled](#ty-the-tasmanian-tiger-version)
+2. [Why limiting support of different versions of Ty is practical](#why)
+3. [Ty Mod Manager's implementation of interval notation](#interval-notation)
+4. [How to make use of the `tyversion` attribute](#applying-ty-version-interval-notation)
 
 ---
 ## Ty the Tasmanian Tiger Version
