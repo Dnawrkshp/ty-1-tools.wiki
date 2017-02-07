@@ -16,9 +16,11 @@ A plugin element is a very simple edit elements. The only information it needs i
 
 ## Usage
 
+`<plugin>value</plugin>`
+
 Type | Name | Required | Description | Usage
 --- | --- | --- | --- | ---
-value | | Yes | The relative plugin path | `<plugin>my plugin.dll</plugin>`
+value | value | Yes | The relative plugin path | `<plugin>my plugin.dll</plugin>`
 
 ---
 ## Example
