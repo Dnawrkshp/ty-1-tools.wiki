@@ -1,6 +1,7 @@
 # Explained in this page
-1. What edit elements are
-2. Where to use edit elements
+1. [What edit elements are](#what)
+2. [Where to use edit elements](#where)
+3. [What edit elements are supported](#who)
 
 ---
 ## What
