@@ -17,24 +17,24 @@ A resource element is one of the more simpler edit elements. The only informatio
 
 ## Usage
 
-Name | Type | Description | Usage
---- | --- | --- | ---
-source | attribute | The source file or folder | source="my modded ui thunderegg.dds"
-dest | attribute | The destination file or folder | dest="prop_common_thunderegg.dds"
+Type | Name | Required | Description | Usage
+--- | --- | --- | --- | ---
+value | | Yes | The source file or folder | `<resource>my modded ui thunderegg.dds</resource>`
+attribute | destination | No | The destination file or folder | `<resource dest="prop_common_thunderegg.dds">...`
 
 ---
 ## Example
 
-[Resource Example](https://github.com/Dnawrkshp/ty-1-tools/blob/master/mod-manager/Examples/single%20mod.xml)
+[Resource Example](https://github.com/Dnawrkshp/ty-1-tools/blob/master/mod-manager/Examples/resource%20example.xml)
 ```XML
 <root>
 	<tymod name="Main Menu Music Override" version="1.0.0" tyversion="" authors="Dnawrkshp" description="Chew Z by ADHDJ (https://soundcloud.com/adhdjklol/chew-z-1)">
-		<resource source="SingleMod/Chew_Z_ADHDJ.ogg" dest="music_frontend.ogg"></resource>
+		<resource destination="music_frontend.ogg">FrontendMods/Chew_Z_ADHDJ.ogg</resource>
 	</tymod>
 </root>
 ```
 
-* The `source` attribute points to a relative file.
-* The `dest` attribute points to a relative file.
+* The value points to a relative file.
+* The `destination` attribute points to a relative file.
 
-In the provided example, the file located at `$(TyInstallationPath)/Mods/SingleMod/Chew_Z_ADHDJ.ogg` is copied into `$(TyInstallationPath)/PC_External/music_frontend.ogg` and effectively changes the Main Menu music.
+In the provided example, the file located at `$(TyInstallationPath)/Mods/FrontendMods/Chew_Z_ADHDJ.ogg` is copied into `$(TyInstallationPath)/PC_External/music_frontend.ogg` and effectively changes the Main Menu music.
