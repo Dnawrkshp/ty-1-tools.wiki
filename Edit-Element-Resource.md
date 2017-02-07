@@ -11,7 +11,7 @@ A Resource edit element is a way to import a file or folder into the [[PC_Extern
 ## How
 A resource element is one of the more simpler edit elements. The only information it needs is the source directory/file and the destination directory/file.
 
-* The source path is relative to the Mods folder the XML is placed in.
+* The source path is relative folder that the XML is placed in.
 * The destination path is relative to the [[PC_External|PC_External]] directory.
 * Do NOT use absolute paths when specifying the source and destination.
 
