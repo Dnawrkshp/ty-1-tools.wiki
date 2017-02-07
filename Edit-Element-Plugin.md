@@ -5,11 +5,11 @@
 
 ---
 ## What
-A Plugin edit element is a way to load a plugin (native dll) into the game. Creating a plugin is complicated and requires knowledge of C/C++. Refer to [[this wiki page|Plugin]] to get started developing a plugin for Ty.
+A Plugin edit element is a way to load a plugin (native DLL) into the game. Creating a plugin is complicated and requires knowledge of C/C++. Refer to [[this wiki page|Plugin]] to get started developing a plugin for Ty.
 
 ---
 ## How
-A plugin element is a very simple edit elements. The only information it needs is the relative path to the plugin dll.
+A plugin element is a very simple edit elements. The only information it needs is the relative path to the plugin DLL.
 
 * The plugin path is relative to the folder that the XML is placed in.
 * Do NOT use absolute paths when specifying the plugin path.
