@@ -1,6 +1,6 @@
 # Explained in this page
-1. How and where to create a new XML mod
-2. The basic format of an XML mod
+1. [How and where to create a new XML mod](#creating-your-xml-file)
+2. [The basic format of an XML mod](#setting-up-your-new-xml-mod)
 
 ---
 ## Creating your XML file
