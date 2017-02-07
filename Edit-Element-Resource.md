@@ -17,10 +17,12 @@ A resource element is one of the more simpler edit elements. The only informatio
 
 ## Usage
 
+`<resource destination="">value</plugin>`
+
 Type | Name | Required | Description | Usage
 --- | --- | --- | --- | ---
-value | | Yes | The source file or folder | `<resource>my modded ui thunderegg.dds</resource>`
-attribute | destination | No | The destination file or folder | `<resource dest="prop_common_thunderegg.dds">...`
+value | value | Yes | The source file or folder | `<resource>my modded ui thunderegg.dds</resource>`
+attribute | destination | No | The destination file or folder | `<resource destination="prop_common_thunderegg.dds">...`
 
 ---
 ## Example
