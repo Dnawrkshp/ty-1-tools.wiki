@@ -5,7 +5,7 @@
 
 ---
 ## What
-A Translation edit element is a way to replace existing translation definitions with your own. This includes renaming menus, levels, boomerangs, and more. Ty supports English, German, Spanish, Italian, and French.
+A Translation edit element is a way to replace existing translation definitions with your own. This includes renaming menus, levels, boomerangs, and more. Ty supports English, German, Spanish, Italian, and French translations.
 
 ---
 ## How
