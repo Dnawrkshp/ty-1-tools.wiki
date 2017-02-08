@@ -40,10 +40,10 @@ attribute | directory | Yes | The relative path to the custom map directory | `<
 attribute | name | Yes | The name of the custom map | `<level name="My Custom Map" ...`
 element | translation | No | Contains the map's translation | `... <translation> ... </translation> ...`
 element | english | No | The map's name English translation | `... <english>My Custom Map</english> ...`
-element | german | No | The map's name German translation | `... <german>Mi mapa personalizado</german> ...`
+element | german | No | The map's name German translation | `... <german>Meine kundenspezifische Karte</german> ...`
 element | spanish | No | The map's name Spanish translation | `... <spanish>Mi mapa personalizado</spanish> ...`
 element | italian | No | The map's name Italian translation | `... <italian>La mia mappa personalizzata</italian> ...`
-element | french | No | The map's name French translation | `... <french>Mi mapa personalizado</french> ...`
+element | french | No | The map's name French translation | `... <french>Ma carte personnalisée</french> ...`
 element | portal | No | The location of the map's portal in Rainbow Cliffs | `... <portal> ... </portal> ...`
 element | x | No | X Coordinate of portal position | `... <x>1200.1</x> ...`
 element | y | No | Y Coordinate of portal position | `... <y>233.0</y> ...`
