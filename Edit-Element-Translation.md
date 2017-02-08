@@ -32,7 +32,7 @@ attribute | name | Yes | Name of the translation definition | `<translation name
 element | english | No | English translation | `...<english>Rainbow Cliffs</english>...`
 element | german | No | German translation | `...<german>Regenbogenklippen</german>...`
 element | spanish | No | Spanish translation | `...<spanish>Acantilados del Arco Iris</spanish>...`
-element | italian | No | Italian translation | `...<italian>Scogliere arcobaleno</italian>>...`
+element | italian | No | Italian translation | `...<italian>Scogliere arcobaleno</italian>...`
 element | french | No | French translation | `...<french>Rainbow Cliffs</french>...`
 
 ---
