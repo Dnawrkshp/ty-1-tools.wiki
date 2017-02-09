@@ -1,7 +1,14 @@
-# Explained in this page
-1. [What is a plugin](#what)
-2. [How to develop a plugin](#developing)
-3. [An example plugin](#example)
+# Contents
+ * [What](#what)
+ * [Developing](#developing)
+   * [New Project](#new-project)
+   * [Project Setup](#project-setup)
+   * [Debugging](#debugging)
+   * [Main](#main)
+   * [Exporting Main](#exporting-main)
+   * [Arguments](#arguments)
+   * [Next Steps](#next-steps)
+ * [Example](#example)
 
 ---
 ## What
