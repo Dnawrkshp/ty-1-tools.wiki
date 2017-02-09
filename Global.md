@@ -1,6 +1,6 @@
-# Explained in this page
-1. [What is a global file](#what)
-2. [Contents of a global file](#contents)
+# Contents
+ * [What](#what)
+ * [File Contents](#file-contents)
 
 ---
 ## What
@@ -14,7 +14,7 @@ global.model | All prop definitions
 global.sound | All sounds definitions
 global.mad | All material definitions
 
-## Contents
+## File Contents
 A global file contains a hierarchical list of key value pairs. Typically, a root entry begins with the key `name`. Anything under it until another root entry is defined is a child property. Child properties can have their own child properties.
 
 ```
