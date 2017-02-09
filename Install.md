@@ -22,7 +22,7 @@ After installation I'd suggest adding a shortcut to the launcher (ty-mod-manager
 ### Installing RKV Extract
 Open the archive and enter the `rkv-extract` directory. Copy the contents of the folder into your Ty installation. To find out where your Ty installation, is refer to [Finding your Ty Installation](#finding-your-ty-installation).
 
-After installation I'd suggest adding a shortcut to the launcher (ty-mod-manager.exe) for easy access. And that's it! You can get started modding or learn how to [[here|Mods]].
+[[To learn how to use RKV Extract.|Using-RKV-Extract]]
 
 ---
 ## Finding your Ty Installation
