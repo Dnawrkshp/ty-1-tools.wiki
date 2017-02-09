@@ -17,7 +17,7 @@ global.mad | All material definitions
 ## Contents
 A global file contains a hierarchical list of key value pairs. Typically, a root entry begins with the key `name`. Anything under it until another root entry is defined is a child property. Child properties can have their own child properties.
 
-```ini
+```
 name Ty
 
 SoundEvent = TyJump
