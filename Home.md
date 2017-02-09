@@ -1,7 +1,12 @@
-### Welcome to the Ty 1 Tools Wiki!
+## Ty 1 Tools Wiki
 
-#### Here lies information regarding the game and modding it.
+<table>
+  <tr>
+    <td>
+         <h3><a href="Install">Installing the Mod Manager</a></h3>
+         <p>Find help downloading and running the Ty Mod Manager.</p>
 
-To get started head to the [[Install page|Install]].
+    </td>
+    </tr>
 
-To get started creating mods, follow [[this guide|Mods]].
+</table>
