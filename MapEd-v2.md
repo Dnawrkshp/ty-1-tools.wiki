@@ -1,6 +1,6 @@
-# Explained in this page
-1. [What is a MapEd v2 file](#what)
-2. [Contents of a MapEd v2 file](#contents)
+# Contents
+ * [What](#what)
+ * [File Contents](#file-contents)
 
 ---
 ## What
@@ -8,5 +8,5 @@ MapEd v2 is the file format used to define a scene for Ty the Tasmanian Tiger. C
 
 All MapEd v2 file have the `.lv2` extension.
 
-## Contents
+## File Contents
 More work understanding the format is required before documentation.
