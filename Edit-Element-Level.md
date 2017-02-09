@@ -1,4 +1,4 @@
-# Explained in this page
+# Contents
  * [What](#what)
  * [Usage](#usage)
  * [Example](#example)
