@@ -1,14 +1,18 @@
-# Explained in this page
-1. [What a custom map is](#what)
-2. [What files are needed for a custom map](#contents)
-4. [Current status](#status)
+# Contents
+ * [What](#what)
+ * [Map Contents](#map-contents)
+   * [LV2](#lv2)
+   * [MDL](#mdl)
+   * [SFX](#sfx)
+   * [VOX](#vox)
+ * [Current status](#status)
 
 ---
 ## What
 It's basically a map/level created by the user. In some cases it is simply a modification to an existing level.
 
 ---
-## Contents
+## Map Contents
 Most files a map uses are determined by the creator, however, a few are required by the game in order to work correctly.
 
 * All `%l` refer to the level ID of the map.
