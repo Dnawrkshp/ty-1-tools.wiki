@@ -5,7 +5,7 @@
    * [MDL](#mdl)
    * [SFX](#sfx)
    * [VOX](#vox)
- * [Current status](#status)
+ * [Status](#status)
 
 ---
 ## What
