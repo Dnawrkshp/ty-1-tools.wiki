@@ -1,20 +1,18 @@
 # Explained in this page
-1. [What is a translation edit element](#what)
-2. [How to use a translation edit element](#how)
-3. [A working example](#example)
+ * [What](#what)
+ * [Usage](#usage)
+ * [Example](#example)
 
 ---
 ## What
 A Translation edit element is a way to replace existing translation definitions with your own. This includes renaming menus, levels, boomerangs, and more. Ty supports English, German, Spanish, Italian, and French translations.
 
 ---
-## How
+## Usage
 A translation element requires the name of the translation (ex: `TEXT_LEVEL_Z1`). You can then overwrite any of the above languages.
 
 * You do not need to overwrite all language definitions
 * Adding a language definition is not supported
-
-## Usage
 
 ```XML
 <translation name="">
