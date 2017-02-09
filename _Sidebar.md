@@ -2,7 +2,7 @@
   * [[Install|Install]]
   * [[Ty Mod Manager|Ty-Mod-Manager]]
   * [[RKV Extract|RKV-Extract]]
-* [[Mods|Mods]]
+* [[XML Mod|XML Mod]]
   * [[Custom Maps|Custom-Map]]
   * [[Plugins|Plugin]]
   * [[Edit Elements|Edit-Elements]]
