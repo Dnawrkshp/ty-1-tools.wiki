@@ -42,7 +42,7 @@ SoundEvent = CriterSplashSmall
     Sound = sfx_0149_tystep_water
 ```
 
-In the above, two root entries are defined. The first, `Ty`, has two child properties. Both child properties define a `SoundEvent` property. Then each `SoundEvent` has a `Range` and `Sound` property defined.
+In the above, two root entries are defined. The first, `Ty`, has two child properties. Both child properties define a `SoundEvent` property. Then each `SoundEvent` has a `Range` and `Material` property defined.
 
 The next root entry also defines a `SoundEvent` property with its own child properties.
 
