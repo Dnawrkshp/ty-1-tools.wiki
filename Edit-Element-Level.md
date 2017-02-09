@@ -1,20 +1,18 @@
 # Explained in this page
-1. [What is a level edit element](#what)
-2. [How to use a level edit element](#how)
-3. [A working example](#example)
+ * [What](#what)
+ * [Usage](#usage)
+ * [Example](#example)
 
 ---
 ## What
 A Level edit element is used to import a level into Ty. For more information on creating a custom level, refer to [[here|Custom Map]].
 
 ---
-## How
+## Usage
 A level element requires a few bits of information. It needs the relative path to the directory containing the level files and a unique name. It also requires language translations and a portal location.
 
 * The directory path is relative to the folder that the XML is placed in.
 * Do NOT use absolute paths when specifying the directory path.
-
-## Usage
 
 ```XML
 <level directory="" name="">
@@ -35,7 +33,7 @@ A level element requires a few bits of information. It needs the relative path t
 ```
 
 Type | Name | Required | Description | Usage
---- | --- | --- | --- | ---
+:--: | :--: | :------: | :---------: | :---:
 attribute | directory | Yes | The relative path to the custom map directory | `<level directory="MyCustomMap/" ...`
 attribute | name | Yes | The name of the custom map | `<level name="My Custom Map" ...`
 element | translation | No | Contains the map's translation | `... <translation> ... </translation> ...`
