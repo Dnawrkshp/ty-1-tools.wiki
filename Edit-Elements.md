@@ -1,7 +1,7 @@
 # Contents
-1. [What](#what)
-3. [Supported Edit Elements](#supported-edit-elements)
-2. [Where](#where)
+ * [What](#what)
+ * [Supported Edit Elements](#supported-edit-elements)
+ * [Where](#where)
 
 ---
 ## What
