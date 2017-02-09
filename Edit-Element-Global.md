@@ -16,7 +16,7 @@ A global element requires the name of the global file you'd like to edit. It als
 ## Usage
 
 ```XML
-<global source="" type="" context="" ...="" value="">
+<global source="" type="" context="" ...="">
   child-properties
 </translation>
 ```
