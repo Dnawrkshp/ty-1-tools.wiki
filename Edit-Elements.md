@@ -1,14 +1,14 @@
-# Explained in this page
-1. [What edit elements are](#what)
-2. [Where to use edit elements](#where)
-3. [What edit elements are supported](#who)
+# Contents
+1. [What](#what)
+3. [Supported Edit Elements](#supported-edit-elements)
+2. [Where](#where)
 
 ---
 ## What
 Edit Elements are elements placed directly within a tymod element. They specify a certain type of mod or edit. Edits tell the Mod Manager what to do.
 
 ---
-## Who
+## Supported Edit Elements
 Currently, the Ty Mod Manager only supports the following edit types.
 
 Type | Description
