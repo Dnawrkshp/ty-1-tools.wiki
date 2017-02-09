@@ -1,19 +1,19 @@
-# Explained in this page
-1. [What is a global edit element](#what)
-2. [How to use a global edit element](#how)
-3. [A working example](#example)
+# Contents
+ * [What](#what)
+ * [Usage](#usage)
+   * [Type](#type)
+   * [Find By Attribute](#find-by-attribute)
+ * [Example](#example)
 
 ---
 ## What
 A Global edit element is a way to replace existing, or add new, global definitions. This is the most complicated [[Edit Element|Edit-Elements]]. You need to understand a [[how a global file is formatted|Global]] before you can start editing it.
 
 ---
-## How
+## Usage
 A global element requires the name of the global file you'd like to edit. It also needs an entry to find within the source global file.
 
 * You can only define one find by attribute
-
-## Usage
 
 ```XML
 <global source="" type="" context="" ...="">
