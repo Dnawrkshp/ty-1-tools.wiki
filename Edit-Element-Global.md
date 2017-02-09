@@ -64,7 +64,7 @@ If you want to find any `name` that has a value containing the word `rang_` endi
 For this example, we're going to edit all the rang definitions with one global edit. Specifically, we're going to set the `flightTime` property to 0.
 
 The start of the rang definitions are like so:
-```
+```javascript
 // ==================================================================== Actors don't go here 
 // ===================================================================== return to actors
 
