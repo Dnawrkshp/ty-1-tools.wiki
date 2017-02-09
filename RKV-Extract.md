@@ -1,7 +1,13 @@
 # Contents
-* [Usage](#usage)
-* [Example](#example)
+ * [What](#what)
+ * [Usage](#usage)
+ * [Example](#example)
 
+---
+## What
+RKV Extract is a windows command-line application for extracting the contents of Krome Studios' proprietary RKV archives.
+
+---
 ## Usage
 ```
 rkv-extract.exe <in_file.rkv> <out_path>
