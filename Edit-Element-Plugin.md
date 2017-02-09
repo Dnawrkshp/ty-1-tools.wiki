@@ -1,25 +1,23 @@
 # Explained in this page
-1. [What is a plugin edit element](#what)
-2. [How to use a plugin edit element](#how)
-3. [A working example](#example)
+ * [What](#what)
+ * [Usage](#usage)
+ * [Example](#example)
 
 ---
 ## What
 A Plugin edit element is a way to load a plugin (native DLL) into the game. Creating a plugin is complicated and requires knowledge of C/C++. Refer to [[this wiki page|Plugin]] to get started developing a plugin for Ty.
 
 ---
-## How
+## Usage
 A plugin element is a very simple edit element. The only information it needs is the relative path to the plugin DLL.
 
 * The plugin path is relative to the folder that the XML is placed in.
 * Do NOT use absolute paths when specifying the plugin path.
 
-## Usage
-
 `<plugin>value</plugin>`
 
 Type | Name | Required | Description | Usage
---- | --- | --- | --- | ---
+:--: | :--: | :------: | :---------: | :---:
 value | value | Yes | The relative plugin path | `<plugin>my plugin.dll</plugin>`
 
 ---
