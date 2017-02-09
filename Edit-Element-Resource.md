@@ -1,26 +1,24 @@
 # Explained in this page
-1. [What is a resource edit element](#what)
-2. [How to use a resource edit element](#how)
-3. [A working example](#example)
+ * [What](#what)
+ * [Usage](#usage)
+ * [Example](#example)
 
 ---
 ## What
 A Resource edit element is a way to import a file or folder into the [[PC_External|PC_External]] directory. In most cases, this is a way to replace existing resources the game loads with your own custom ones. So if you'd like to reskin Ty to be a ninja, you'd import the appropriate textures using this edit element.
 
 ---
-## How
+## Usage
 A resource element is one of the more simpler edit elements. The only information it needs is the source directory/file and the destination directory/file.
 
 * The source path is relative folder that the XML is placed in.
 * The destination path is relative to the [[PC_External|PC_External]] directory.
 * Do NOT use absolute paths when specifying the source and destination.
 
-## Usage
-
 `<resource destination="">value</plugin>`
 
 Type | Name | Required | Description | Usage
---- | --- | --- | --- | ---
+:--: | :--: | :------: | :---------: | :---:
 value | value | Yes | The source file or folder | `<resource>my modded ui thunderegg.dds</resource>`
 attribute | destination | No | The destination file or folder | `<resource destination="prop_common_thunderegg.dds">...`
 
