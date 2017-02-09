@@ -7,6 +7,7 @@
   * [Command Arguments on Test](#test-command-arguments)
 * [Mods](#mods)
   * [Custom Map Import Order](#custom-map-import-order)
+* [Error Log](#error-log)
 
 ## Play
 The Play button installs the enabled mods and then starts Ty.
@@ -45,3 +46,7 @@ The Mods form contains a list of all mods and all custom maps. Here you can enab
 This specifies the order the maps are loaded in. This is managed automatically by the program and is only available to edit for troubleshooting. 
 
 This is designed to make consistent custom map level IDs. Adding and removing custom maps won't change the level ID of different custom maps. This helps ensure that a save doesn't have an invalid level ID.
+
+---
+# Error Log
+All errors and warnings are outputted into `mod-manager.log`. There are also displayed in the bottom right corner of the Main form. 
