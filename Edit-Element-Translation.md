@@ -25,7 +25,7 @@ A translation element requires the name of the translation (ex: `TEXT_LEVEL_Z1`)
 ```
 
 Type | Name | Required | Description | Usage
---- | --- | --- | --- | ---
+:--: | :--: | :------: | :---------: | :---:
 attribute | name | Yes | Name of the translation definition | `<translation name="TEXT_LEVEL_Z1">...`
 element | english | No | English translation | `...<english>Rainbow Cliffs</english>...`
 element | german | No | German translation | `...<german>Regenbogenklippen</german>...`
