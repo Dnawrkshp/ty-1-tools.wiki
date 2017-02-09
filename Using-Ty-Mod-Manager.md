@@ -48,5 +48,5 @@ This specifies the order the maps are loaded in. This is managed automatically b
 This is designed to make consistent custom map level IDs. Adding and removing custom maps won't change the level ID of different custom maps. This helps ensure that a save doesn't have an invalid level ID.
 
 ---
-# Error Log
+## Error Log
 All errors and warnings are outputted into `mod-manager.log`. There are also displayed in the bottom right corner of the Main form. 
