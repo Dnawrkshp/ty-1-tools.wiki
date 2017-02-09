@@ -24,7 +24,7 @@
 
   <tr>
     <td>
-       <h3><a href="Mods">Using XML Mods</a></h3>
+       <h3><a href="XML Mod">Using XML Mods</a></h3>
        <p>Discover how to create and install XML Mods for Ty.</p>
     </td>
   </tr>
